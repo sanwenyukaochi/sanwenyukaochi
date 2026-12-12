@@ -1,0 +1,40 @@
+name: Minecraft-Bedrock
+
+services:
+  Minecraft-Bedrock:
+    container_name: Minecraft-Bedrock
+    image: itzg/minecraft-bedrock-server:2026.12.0
+    mem_limit: 2g
+    environment:
+      TZ: Asia/Shanghai
+      # Agree to https://www.minecraft.net/eula before setting MC_BEDROCK_EULA=TRUE.
+      EULA: ${MC_BEDROCK_EULA:?Set MC_BEDROCK_EULA to TRUE after accepting the Minecraft EULA}
+      VERSION: ${MC_BEDROCK_VERSION:-LATEST}
+      SERVER_NAME: ${MC_BEDROCK_SERVER_NAME:-Minecraft Bedrock}
+      GAMEMODE: survival
+      DIFFICULTY: normal
+      MAX_PLAYERS: "10"
+      ONLINE_MODE: "true"
+      ALLOW_LIST: ${MC_BEDROCK_ALLOW_LIST:-false}
+      ALLOW_LIST_USERS: ${MC_BEDROCK_ALLOW_LIST_USERS:-}
+      TRANSPORT: nethernet
+      # Use the Docker host's IPv4 address as seen by players, such as 192.168.1.10.
+      SERVER_UDP_PORTS: "${MC_BEDROCK_HOST_IP:?Set MC_BEDROCK_HOST_IP to the IPv4 address players connect to}:19140-19155:19140-19155"
+    volumes: [Minecraft-Bedrock-Data:/data]
+    network_mode: bridge
+    ports:
+      - "19132:19132/tcp"
+      - "19140-19155:19140-19155/udp"
+    stdin_open: true
+    tty: true
+    stop_grace_period: 30s
+    restart: unless-stopped
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "2m"
+        max-file: "2"
+
+volumes:
+  Minecraft-Bedrock-Data:
+    name: Minecraft-Bedrock-Data
