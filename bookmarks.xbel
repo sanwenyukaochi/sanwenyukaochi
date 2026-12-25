@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :485: for Floccus bookmark sync browser extension -->
+<!--- highestId :488: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Bookmarks Bar</title>
@@ -217,9 +217,6 @@
         </bookmark>
         <bookmark href="https://ue5wiki.com/" id="262">
           <title>虚幻社区知识库</title>
-        </bookmark>
-        <bookmark href="https://www.yunqiaowang.cn/" id="263">
-          <title>云桥网</title>
         </bookmark>
         <bookmark href="https://lucky.wang/" id="264">
           <title>王走运Lucky</title>
@@ -441,11 +438,11 @@
     </folder>
     <folder id="190">
       <title>Z-library</title>
-      <bookmark href="https://zh.go-to-library.sk/" id="423">
-        <title>Z-Library项目</title>
-      </bookmark>
       <bookmark href="https://z-lib.sk/" id="424">
         <title>https://z-lib.sk/</title>
+      </bookmark>
+      <bookmark href="https://zh.go-to-library.sk/" id="423">
+        <title>Z-Library项目</title>
       </bookmark>
       <bookmark href="https://zh.go-to-library.sk/#email_tab" id="425">
         <title>发送邮件 blackbox@1delivery.re</title>
@@ -841,9 +838,6 @@
     <bookmark href="https://console.huaweicloud.com/console/?locale=zh-cn&amp;region=cn-east-3#/home" id="18">
       <title>华为云控制台</title>
     </bookmark>
-    <bookmark href="https://www.92ydl.com/" id="19">
-      <title>92资源站-IT学习网-每日更新</title>
-    </bookmark>
     <bookmark href="https://spidertools.cn/#/curl2Request" id="20">
       <title>爬虫工具库-spidertools.cn</title>
     </bookmark>
@@ -923,6 +917,9 @@
       <title>language</title>
       <folder id="483">
         <title>Kotlin</title>
+        <bookmark href="https://openaidoc.org/" id="485">
+          <title>Open AIDoc</title>
+        </bookmark>
       </folder>
       <folder id="484">
         <title>JAVA</title>
@@ -936,9 +933,6 @@
           </bookmark>
         </folder>
       </folder>
-      <bookmark href="https://openaidoc.org/" id="485">
-        <title>Open AIDoc</title>
-      </bookmark>
     </folder>
     <folder id="481">
       <title>Database</title>
@@ -949,18 +943,18 @@
         </bookmark>
       </folder>
     </folder>
-    <bookmark href="https://refactoringguru.cn/" id="475">
-      <title>代码重构和设计模式</title>
-    </bookmark>
-    <bookmark href="https://www.cnblogs.com/aquester/p/19791985" id="476">
-      <title>Harness Engineering 从零理解到动手实践 - 岚天逸见 - 博客园</title>
-    </bookmark>
     <folder id="482">
       <title>Middleware</title>
       <bookmark href="https://blog.csdn.net/A_art_xiang/article/details/125525864" id="474">
         <title>redisson使用全解——redisson官方文档+注释（上篇）-CSDN博客</title>
       </bookmark>
     </folder>
+    <bookmark href="https://refactoringguru.cn/" id="475">
+      <title>代码重构和设计模式</title>
+    </bookmark>
+    <bookmark href="https://www.cnblogs.com/aquester/p/19791985" id="476">
+      <title>Harness Engineering 从零理解到动手实践 - 岚天逸见 - 博客园</title>
+    </bookmark>
   </folder>
   <folder id="11">
     <title>course</title>
@@ -980,12 +974,24 @@
   <bookmark href="https://home.aveek.io/GitHub-Profile-Badges/" id="31">
     <title>GitHub Profile Badges</title>
   </bookmark>
-  <bookmark href="https://jokerconf.com/en/archive/2024/" id="32">
-    <title>Joker 2024 | 面向有经验开发者的 Java 会议 --- Joker 2024 | Java сonference for experienced developers</title>
+  <bookmark href="https://jokerconf.com/" id="486">
+    <title>Joker</title>
+  </bookmark>
+  <bookmark href="https://ip.net.coffee/" id="487">
+    <title>Net.Coffee</title>
   </bookmark>
 </folder>
 <folder id="2">
   <title>Other Bookmarks</title>
+  <folder id="488">
+    <title>资源站</title>
+    <bookmark href="https://www.92ydl.com/" id="19">
+      <title>92资源站</title>
+    </bookmark>
+    <bookmark href="https://www.yunqiaowang.cn/" id="263">
+      <title>云桥网</title>
+    </bookmark>
+  </folder>
   <bookmark href="https://www.16personalities.com/ch" id="36">
     <title>16Personalities</title>
   </bookmark>
